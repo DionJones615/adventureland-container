@@ -27,6 +27,6 @@
     "test:unit": "node --test test/unit/*.test.mjs"
   },
   "dependencies": {
-    "mongodb-memory-server": "^10.2.0"
+    "mongodb-memory-server": "^12.0.0"
   }
 }
